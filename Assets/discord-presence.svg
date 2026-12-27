@@ -37,19 +37,19 @@
 
   <!-- Status dot -->
   <circle cx="84" cy="84" r="9"  fill="#0d1117"/>
-  <circle cx="84" cy="84" r="6.5" fill="#747f8d"/>
+  <circle cx="84" cy="84" r="6.5" fill="#f04747"/>
 
   <!-- Profile text — white + #ffb6c1 sub, matching README font style -->
   <text x="112" y="34" font-family="Segoe UI,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">RhythmGC</text>
   <text x="112" y="53" font-family="Segoe UI,sans-serif" font-size="13" fill="#ffb6c1" opacity="0.85">@rhythmgc</text>
-  <text x="112" y="73" font-family="Segoe UI,sans-serif" font-size="12" font-style="italic" fill="#ff69b4">""</text>
+  <text x="112" y="73" font-family="Segoe UI,sans-serif" font-size="12" font-style="italic" fill="#ff69b4">"Open your eyes to see the world. It isn't…"</text>
 
   <!-- Status badge pill — #ff69b4 border like README table -->
   <rect x="112" y="80" width="68" height="18" rx="9"
         fill="#ff69b4" fill-opacity="0.20"
         stroke="#ff69b4" stroke-width="1.2"/>
   <text x="146" y="93" text-anchor="middle"
-        font-family="Segoe UI,sans-serif" font-size="10" font-weight="bold" fill="#ffffff">OFFLINE</text>
+        font-family="Segoe UI,sans-serif" font-size="10" font-weight="bold" fill="#ffffff">DND</text>
 
   <!-- Divider — same #ff69b4 as README pink-divider.svg -->
   <line x1="12" y1="110" x2="468" y2="110"
@@ -62,7 +62,7 @@
                   stroke="#ff69b4" stroke-width="1.5" stroke-opacity="0.4"/>
             
         <rect x="10" y="10" width="42" height="42" rx="8" fill="#ff69b4" opacity="0.15"/>
-        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjMTc5MWNmIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02MS4xMTMgNC44ODZDNTUuODIgMTcuNzg4IDUyLjYyOSAyNi4yMyA0Ni43MzggMzguNzQ5YzMuNjEzIDMuODA1IDguMDQ3IDguMjQyIDE1LjI0NiAxMy4yNS03Ljc0Mi0zLjE2OC0xMy4wMi02LjM0Ny0xNi45NjktOS42NDgtNy41MzkgMTUuNjQ0LTE5LjM1MSAzNy45MzMtNDMuMzI0IDgwLjc3IDE4Ljg0NC0xMC44MTcgMzMuNDUtMTcuNDg1IDQ3LjA1OS0yMC4wMzJhMzMuOTg5IDMzLjk4OSAwIDAgMS0uODk1LTguMDIzbC4wMjQtLjYwMmMuMjk2LTEyLjAwNCA2LjU3OC0yMS4yMzggMTQuMDE1LTIwLjYxIDcuNDM4LjYyNiAxMy4yMjMgMTAuODcyIDEyLjkyMiAyMi44NzYtLjA1NSAyLjI2MS0uMzEyIDQuNDMzLS43NjIgNi40NDkgMTMuNDY1IDIuNjIxIDI3LjkxNCA5LjI3MyA0Ni41IDE5Ljk0MS0zLjY2NC02LjcwNy02LjkzMy0xMi43NTctMTAuMDU4LTE4LjUyLTQuOTIyLTMuNzkyLTEwLjA1NS04LjcyNi0yMC41MjQtMTQuMDczIDcuMTk2IDEuODYzIDEyLjM0OCA0LjAwNyAxNi4zNjQgNi40MDZDNzQuNTc4IDM4LjEyIDcyLjAwNCAzMC4zMDggNjEuMTEzIDQuODg2Wm0wIDAiLz48cGF0aCBkPSJNMTIxLjE0IDExMi41N3YtMy4yNDNoLTEuMjE1di0uNDMzaDIuOTN2LjQzM2gtMS4yMjN2My4yNDNoLS40OTJNMTIzLjM2MyAxMTIuNTd2LTMuNjc2aC43MzRsLjg3NSAyLjYwMWMuMDgyLjI0My4xNC40MjYuMTc2LjU0My4wNDMtLjEzMi4xMS0uMzI4LjItLjU4NmwuODgyLTIuNTU4aC42NnYzLjY3NmgtLjQ3MnYtMy4wNzlsLTEuMDc1IDMuMDc5aC0uNDQxbC0xLjA2Ni0zLjEzdjMuMTNoLS40NzMiLz48L2c+PC9zdmc+Cg==" x="10" y="10" width="42" height="42"/>
+        
         <text x="62" y="26" font-family="Segoe UI,sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Arch Linux</text>
         <text x="62" y="43" font-family="Segoe UI,sans-serif" font-size="11" fill="#ffffff">Operating System</text>
         <text x="62" y="56" font-family="Segoe UI,sans-serif" font-size="10" fill="#ffb6c1">I use Arch BTW</text>
@@ -74,7 +74,7 @@
                   stroke="#ff69b4" stroke-width="1.5" stroke-opacity="0.4"/>
             
         <rect x="10" y="10" width="42" height="42" rx="8" fill="#57A143" opacity="0.15"/>
-        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4gPGRlZnM+IDxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjAuNSIgeDI9IjAuNSIgeTE9IjAiIHkyPSIxIiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDMyLjk1NzAzIDAgMCAxNTQuNzIyNjYgLjQyNiAuNDI2KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPiA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxNmIwZWQiIHN0b3Atb3BhY2l0eT0iLjgiIC8+IDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBmNTliMiIgc3RvcC1vcGFjaXR5PSIuODM1Mjk0IiAvPiA8L2xpbmVhckdyYWRpZW50PiA8bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIwLjUiIHgyPSIwLjUiIHkxPSIwIiB5Mj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgtMzMuNTkzNzUgMCAwIDE1NC43MjI2NiAxMjggLjQyNikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4gPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjN2RiNjQzIiAvPiA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzNjc1MzMiIC8+IDwvbGluZWFyR3JhZGllbnQ+IDxsaW5lYXJHcmFkaWVudCBpZD0iYyIgeDE9IjAuNSIgeDI9IjAuNSIgeTE9IjAiIHkyPSIxIiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEwOS43MTQ4NCAwIDAgMTU0LjcyNjU2IDkuMzU1IC42MzcpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+IDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzg4YzY0OSIgc3RvcC1vcGFjaXR5PSIuOCIgLz4gPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDM5MjQwIiBzdG9wLW9wYWNpdHk9Ii44MzkyMTYiIC8+IDwvbGluZWFyR3JhZGllbnQ+IDwvZGVmcz4gPGcgZmlsbC1ydWxlPSJldmVub2RkIj4gPHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTS40MjYgMzMuNzAzIDMzLjM4My40MjZ2MTU0LjcyMkwuNDI2IDEyMi4yNThabTAgMCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAuOTUgLS4zNTIpIHNjYWxlKC44MjYxNCkiIC8+IDxwYXRoIGZpbGw9InVybCgjYikiIGQ9Ik0xMjcuNzczIDM0IDk0LjQwNi40MjZsLjY3NiAxNTQuNzIyTDEyOCAxMjIuMjU0Wm0wIDAiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwLjk1IC0uMzUyKSBzY2FsZSguODI2MTQpIiAvPiA8cGF0aCBmaWxsPSJ1cmwoI2MpIiBkPSJtMzMuMzc5LjYzNyA4NS42OTEgMTMwLjc1LTIzLjk4IDIzLjk3Nkw5LjM1NSAyNC45MDNabTAgMCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAuOTUgLS4zNTIpIHNjYWxlKC44MjYxNCkiIC8+IDxwYXRoIGZpbGwtb3BhY2l0eT0iMC4xMjk0MTIiIGQ9Im0zOC41MyA1MC4wMS0uMDQgNC4yNDQtMjEuNzQzLTMyLjE4IDIuMDE0LTIuMDZ6bTAgMCIgLz4gPC9nPiA8L3N2Zz4K" x="10" y="10" width="42" height="42"/>
+        
         <text x="62" y="26" font-family="Segoe UI,sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Neovim</text>
         <text x="62" y="43" font-family="Segoe UI,sans-serif" font-size="11" fill="#ffffff">Text Editor</text>
         <text x="62" y="56" font-family="Segoe UI,sans-serif" font-size="10" fill="#ffb6c1">Editing README.md</text>
